@@ -1,0 +1,7 @@
+name = "math"
+version = "1.0.0"
+description = "A basic math library for Titan"
+author = "Thomas"
+license = "MIT"
+entry = "math.titan"
+sha256 = "167ae4c5544285f585c5dc0a1a8b59cc076eca6dd8c39393adfebc8cc1d3ba57"

@@ -1,0 +1,7 @@
+fn add(a: number, b: number) -> number {
+    return a + b;
+}
+
+fn subtract(a: number, b: number) -> number {
+    return a - b;
+}
